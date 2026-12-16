@@ -43,9 +43,9 @@ RUN npm install
 # 3. Copier le reste du code (SANS le node_modules du Mac)
 COPY CYDocs-front/. .
 
-# 4. Supprimer les lignes chmod qui font planter le build
- RUN chmod +x ./node_modules/.bin/vite  
- RUN chmod +x node_modules/@esbuild/linux-x64/bin/esbuild 
+# # 4. Supprimer les lignes chmod qui font planter le build
+#  RUN chmod +x ./node_modules/.bin/vite  
+#  RUN chmod +x node_modules/@esbuild/linux-x64/bin/esbuild 
 
 # 5. Build et Serve
 RUN npm run build
